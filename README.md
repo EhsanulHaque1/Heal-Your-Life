@@ -1,16 +1,45 @@
-# healyourlife
+# HealYourLife
 
-A new Flutter project.
+A comprehensive health and wellness companion app built with Flutter. **HealYourLife** helps users track their physical health, manage medications, and access emergency information in one centralized location.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+*   **Pill Reminder:** Schedule and receive notifications for medications using local notifications.
+*   **BMI/BMR Calculator:** Calculate Body Mass Index and Basal Metabolic Rate to monitor fitness levels.
+*   **User Profile Management:** Personalized setup including height, weight, and profile picture support (compatible with Mobile and Web).
+*   **Emergency Info:** Quick access to vital health information and emergency contacts.
+*   **Persistent Storage:** Uses `shared_preferences` to save user data and application state locally.
+*   **Cross-Platform Image Handling:** Custom logic to handle profile images across Mobile (file system) and Web (Base64) platforms.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+*   **Framework:** [Flutter](https://flutter.dev/)
+*   **Language:** [Dart](https://dart.dev/)
+*   **State Management:** Modern `StatefulWidget` patterns.
+*   **Local Storage:** [shared_preferences](https://pub.dev/packages/shared_preferences)
+*   **Notifications:** [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📋 Prerequisites
+
+Before running the project, ensure you have:
+*   [Flutter SDK](https://docs.flutter.dev/get-started/install) (Stable channel)
+*   Android Studio or VS Code with Flutter extensions.
+*   An Android/iOS emulator or a physical device.
+
+## ⚙️ Installation & Setup
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/Heal-Your-Life.git
+    cd Heal-Your-Life
+
+lib/
+├── main.dart                 # App entry point, HomeScreen, and Theme
+├── profile_screen.dart       # User profile view and editing
+├── splash_screen.dart        # Initial loading screen
+├── user_setup_screen.dart    # First-time user onboarding
+├── bmi_bmr_calculator_screen.dart
+├── pill_reminder_screen.dart
+├── emergency_info_screen.dart
+└── services/
+└── notification_service.dart # Local notification logic
